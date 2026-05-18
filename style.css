@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: hsl(216, 13%, 8%);
+  font-family: 'Overpass', sans-serif;
+}
+
+.page { display: none; }
+.page.active {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; min-height: 100vh;
+}
+
+.card {
+  background: hsl(213, 14%, 13%);
+  border-radius: 20px;
+  padding: 2rem;
+  width: 360px;
+}
+.card.center { text-align: center; }
+
+.icon-circle {
+  width: 50px; height: 50px;
+  background: hsl(213, 19%, 18%);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.icon-circle svg { width: 22px; height: 22px; fill: hsl(25, 97%, 53%); }
+
+h1 { color: hsl(0, 100%, 100%); font-size: 1.4rem; margin-bottom: 0.6rem; }
+p  { color: hsl(217, 12%, 63%); font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.5rem; }
+
+.ratings { display: flex; gap: 12px; margin-bottom: 1.5rem; }
+.ratings button {
+  width: 52px; height: 52px;
+  border-radius: 50%; border: none;
+  background: #272d3d; color: #737987;
+  font-size: 1rem; font-weight: 600; cursor: pointer;
+}
+.ratings button:hover         { background: hsl(25, 97%, 53%); color: #fff; }
+.ratings button:focus-visible { outline: 2px solid hsl(25, 97%, 53%); outline-offset: 3px; }
+.ratings button.selected      { background: hsl(25, 97%, 53%); color: #fff; }
+
+.submit {
+  width: 100%; padding: 14px;
+  border-radius: 999px; border: none;
+  font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+}
+.submit:not(:disabled)        { background: hsl(25, 97%, 53%); color: hsl(216, 12%, 8%); }
+.submit:not(:disabled):hover  { background: hsl(25, 97%, 53%); }
+.submit:focus-visible         { outline: 2px solid hsl(25, 97%, 53%); outline-offset: 3px; }
+
+.badge {
+  display: inline-block;
+  background: hsl(213, 19%, 18%); color: hsl(25, 97%, 53%);
+  font-size: 0.8rem; padding: 6px 16px;
+  border-radius: 999px; margin-bottom: 1.2rem;
+}
+
+.illustration {
+  position: relative;
+  width: 150px; height: 110px;
+  margin: 0 auto 1.5rem;
+}

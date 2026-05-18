@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="favicon-32x32.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rating</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.google.com/specimen/Overpass" rel='stylesheet'>
+
+</head>
+<body>
+
+  <div class="page active" id="page-rating">
+    <div class="card">
+      <div class="icon-circle">
+        <img src="icon-star.svg" alt="zdjecie">
+      </div>
+      <h1>How did we do?</h1>
+      <p>Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+      <div class="ratings">
+        <button data-val="1">1</button>
+        <button data-val="2">2</button>
+        <button data-val="3">3</button>
+        <button data-val="4">4</button>
+        <button data-val="5">5</button>
+      </div>
+      <button class="submit" id="submitBtn" >SUBMIT</button>
+    </div>
+  </div>
+
+  <div class="page" id="page-thanks">
+    <div class="card center">
+      <div class="illustration">
+      <img src="illustration-thank-you.svg" alt="zdjecie">
+      </div>
+      <div class="badge" id="badge">You selected ? out of 5</div>
+      <h1>Thank you!</h1>
+      <p>We appreciate you taking the time to give a rating. If you ever need more support, don't hesitate to get in touch!</p>
+    </div>
+  </div>
+  <script src="main.js"></script>
+  
+</body>
+</html>
